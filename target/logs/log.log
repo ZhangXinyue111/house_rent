@@ -1,0 +1,87 @@
+2022-11-25 00:16:30.492  INFO 28448 --- [main] com.javaclimb.houserent.Application      : Starting Application v1.0.0-SNAPSHOT on DESKTOP-KDUIDUU with PID 28448 (F:\xiangmu\SpringBootDemo\houserentDemo\houserent\target\houserent.jar started by ttsuccess in F:\xiangmu\SpringBootDemo\houserentDemo\houserent\target)
+2022-11-25 00:16:30.503  INFO 28448 --- [main] com.javaclimb.houserent.Application      : No active profile set, falling back to default profiles: default
+2022-11-25 00:16:30.670  INFO 28448 --- [main] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2022-11-25 00:16:32.449  WARN 28448 --- [main] o.m.s.mapper.ClassPathMapperScanner      : No MyBatis mapper was found in '[com.example.ssm.rental.mapper]' package. Please check your configuration.
+2022-11-25 00:16:34.310  INFO 28448 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 9999 (http)
+2022-11-25 00:16:34.376  INFO 28448 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2022-11-25 00:16:34.377  INFO 28448 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.22]
+2022-11-25 00:16:34.407  INFO 28448 --- [main] o.a.catalina.core.AprLifecycleListener   : Loaded APR based Apache Tomcat Native library [1.2.31] using APR version [1.7.0].
+2022-11-25 00:16:34.408  INFO 28448 --- [main] o.a.catalina.core.AprLifecycleListener   : APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true].
+2022-11-25 00:16:34.408  INFO 28448 --- [main] o.a.catalina.core.AprLifecycleListener   : APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+2022-11-25 00:16:34.419  INFO 28448 --- [main] o.a.catalina.core.AprLifecycleListener   : OpenSSL successfully initialized [OpenSSL 1.1.1l  24 Aug 2021]
+2022-11-25 00:16:36.084  INFO 28448 --- [main] org.apache.jasper.servlet.TldScanner     : At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+2022-11-25 00:16:36.315  INFO 28448 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2022-11-25 00:16:36.318  INFO 28448 --- [main] o.s.web.context.ContextLoader            : Root WebApplicationContext: initialization completed in 5642 ms
+2022-11-25 00:16:36.607  INFO 28448 --- [main] c.a.d.s.b.a.DruidDataSourceAutoConfigure : Init DruidDataSource
+2022-11-25 00:16:36.954  INFO 28448 --- [main] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} inited
+2022-11-25 00:16:39.051  INFO 28448 --- [main] o.s.s.c.ThreadPoolTaskScheduler          : Initializing ExecutorService 'taskScheduler'
+2022-11-25 00:16:39.246  INFO 28448 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 9999 (http) with context path ''
+2022-11-25 00:16:39.257  INFO 28448 --- [main] com.javaclimb.houserent.Application      : Started Application in 9.621 seconds (JVM running for 10.133)
+2022-11-25 00:16:39.261  INFO 28448 --- [main] com.javaclimb.houserent.Application      : Verio started at http://localhost:9999
+2022-11-25 00:16:49.307  INFO 28448 --- [http-nio-9999-exec-1] o.apache.tomcat.util.http.parser.Cookie  : A cookie header was received [1666156401,1666159462,1666760601; JSESSIONID=0D352607DA0CB550E7D731423292554A] that contained an invalid cookie. That cookie will be ignored.
+ Note: further occurrences of this error will be logged at DEBUG level.
+2022-11-25 00:16:49.326  INFO 28448 --- [http-nio-9999-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2022-11-25 00:16:49.327  INFO 28448 --- [http-nio-9999-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2022-11-25 00:16:49.344  INFO 28448 --- [http-nio-9999-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 17 ms
+2022-11-25 16:50:59.677  INFO 6188 --- [main] com.javaclimb.houserent.Application      : Starting Application v1.0.0-SNAPSHOT on DESKTOP-KDUIDUU with PID 6188 (F:\xiangmu\SpringBootDemo\houserentDemo\houserent\target\houserent.jar started by ttsuccess in F:\xiangmu\SpringBootDemo\houserentDemo\houserent\target)
+2022-11-25 16:50:59.699  INFO 6188 --- [main] com.javaclimb.houserent.Application      : No active profile set, falling back to default profiles: default
+2022-11-25 16:50:59.770  INFO 6188 --- [main] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2022-11-25 16:51:00.540  WARN 6188 --- [main] o.m.s.mapper.ClassPathMapperScanner      : No MyBatis mapper was found in '[com.example.ssm.rental.mapper]' package. Please check your configuration.
+2022-11-25 16:51:01.683  INFO 6188 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 9999 (http)
+2022-11-25 16:51:01.709  INFO 6188 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2022-11-25 16:51:01.710  INFO 6188 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.22]
+2022-11-25 16:51:01.723  INFO 6188 --- [main] o.a.catalina.core.AprLifecycleListener   : Loaded APR based Apache Tomcat Native library [1.2.31] using APR version [1.7.0].
+2022-11-25 16:51:01.723  INFO 6188 --- [main] o.a.catalina.core.AprLifecycleListener   : APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true].
+2022-11-25 16:51:01.723  INFO 6188 --- [main] o.a.catalina.core.AprLifecycleListener   : APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+2022-11-25 16:51:01.727  INFO 6188 --- [main] o.a.catalina.core.AprLifecycleListener   : OpenSSL successfully initialized [OpenSSL 1.1.1l  24 Aug 2021]
+2022-11-25 16:51:02.893  INFO 6188 --- [main] org.apache.jasper.servlet.TldScanner     : At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+2022-11-25 16:51:03.098  INFO 6188 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2022-11-25 16:51:03.099  INFO 6188 --- [main] o.s.web.context.ContextLoader            : Root WebApplicationContext: initialization completed in 3329 ms
+2022-11-25 16:51:03.277  INFO 6188 --- [main] c.a.d.s.b.a.DruidDataSourceAutoConfigure : Init DruidDataSource
+2022-11-25 16:51:03.435  INFO 6188 --- [main] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} inited
+2022-11-25 16:51:04.750  INFO 6188 --- [main] o.s.s.c.ThreadPoolTaskScheduler          : Initializing ExecutorService 'taskScheduler'
+2022-11-25 16:51:04.861  INFO 6188 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 9999 (http) with context path ''
+2022-11-25 16:51:04.865  INFO 6188 --- [main] com.javaclimb.houserent.Application      : Started Application in 5.734 seconds (JVM running for 6.151)
+2022-11-25 16:51:04.867  INFO 6188 --- [main] com.javaclimb.houserent.Application      : Verio started at http://localhost:9999
+2022-11-25 16:51:06.494  INFO 6188 --- [http-nio-9999-exec-1] o.apache.tomcat.util.http.parser.Cookie  : A cookie header was received [1666156401,1666159462,1666760601] that contained an invalid cookie. That cookie will be ignored.
+ Note: further occurrences of this error will be logged at DEBUG level.
+2022-11-25 16:51:06.509  INFO 6188 --- [http-nio-9999-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2022-11-25 16:51:06.510  INFO 6188 --- [http-nio-9999-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2022-11-25 16:51:06.524  INFO 6188 --- [http-nio-9999-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 14 ms
+2022-11-25 17:17:12.405  INFO 15916 --- [main] com.javaclimb.houserent.Application      : Starting Application v1.0.0-SNAPSHOT on DESKTOP-KDUIDUU with PID 15916 (F:\xiangmu\SpringBootDemo\houserentDemo\houserent\target\houserent.jar started by ttsuccess in F:\xiangmu\SpringBootDemo\houserentDemo\houserent\target)
+2022-11-25 17:17:12.410  INFO 15916 --- [main] com.javaclimb.houserent.Application      : No active profile set, falling back to default profiles: default
+2022-11-25 17:17:12.487  INFO 15916 --- [main] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2022-11-25 17:17:13.151  WARN 15916 --- [main] o.m.s.mapper.ClassPathMapperScanner      : No MyBatis mapper was found in '[com.example.ssm.rental.mapper]' package. Please check your configuration.
+2022-11-25 17:17:14.342  INFO 15916 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 9999 (http)
+2022-11-25 17:17:14.377  INFO 15916 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2022-11-25 17:17:14.378  INFO 15916 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.22]
+2022-11-25 17:17:14.392  INFO 15916 --- [main] o.a.catalina.core.AprLifecycleListener   : Loaded APR based Apache Tomcat Native library [1.2.31] using APR version [1.7.0].
+2022-11-25 17:17:14.392  INFO 15916 --- [main] o.a.catalina.core.AprLifecycleListener   : APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true].
+2022-11-25 17:17:14.392  INFO 15916 --- [main] o.a.catalina.core.AprLifecycleListener   : APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+2022-11-25 17:17:14.398  INFO 15916 --- [main] o.a.catalina.core.AprLifecycleListener   : OpenSSL successfully initialized [OpenSSL 1.1.1l  24 Aug 2021]
+2022-11-25 17:17:15.510  INFO 15916 --- [main] org.apache.jasper.servlet.TldScanner     : At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+2022-11-25 17:17:15.702  INFO 15916 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2022-11-25 17:17:15.702  INFO 15916 --- [main] o.s.web.context.ContextLoader            : Root WebApplicationContext: initialization completed in 3214 ms
+2022-11-25 17:17:15.881  INFO 15916 --- [main] c.a.d.s.b.a.DruidDataSourceAutoConfigure : Init DruidDataSource
+2022-11-25 17:17:16.044  INFO 15916 --- [main] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} inited
+2022-11-25 17:17:17.281  INFO 15916 --- [main] o.s.s.c.ThreadPoolTaskScheduler          : Initializing ExecutorService 'taskScheduler'
+2022-11-25 17:17:17.376  INFO 15916 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 9999 (http) with context path ''
+2022-11-25 17:17:17.380  INFO 15916 --- [main] com.javaclimb.houserent.Application      : Started Application in 5.5 seconds (JVM running for 5.92)
+2022-11-25 17:17:17.383  INFO 15916 --- [main] com.javaclimb.houserent.Application      : Verio started at http://localhost:9999
+2022-11-25 17:17:19.894  INFO 15916 --- [http-nio-9999-exec-1] o.apache.tomcat.util.http.parser.Cookie  : A cookie header was received [1666156401,1666159462,1666760601] that contained an invalid cookie. That cookie will be ignored.
+ Note: further occurrences of this error will be logged at DEBUG level.
+2022-11-25 17:17:19.909  INFO 15916 --- [http-nio-9999-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2022-11-25 17:17:19.909  INFO 15916 --- [http-nio-9999-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2022-11-25 17:17:19.918  INFO 15916 --- [http-nio-9999-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 9 ms
+2022-11-25 17:28:02.764  WARN 15916 --- [http-nio-9999-exec-8] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.validation.BindException: org.springframework.validation.BeanPropertyBindingResult: 1 errors
+Field error in object 'house' on field 'area': rejected value [ 23平方米]; codes [typeMismatch.house.area,typeMismatch.area,typeMismatch.java.lang.Double,typeMismatch]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [house.area,area]; arguments []; default message [area]]; default message [Failed to convert property value of type 'java.lang.String' to required type 'java.lang.Double' for property 'area'; nested exception is java.lang.NumberFormatException: For input string: "23平方米"]]
+2022-11-25 17:28:06.437  WARN 15916 --- [http-nio-9999-exec-9] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.validation.BindException: org.springframework.validation.BeanPropertyBindingResult: 1 errors
+Field error in object 'house' on field 'area': rejected value [ 23平方米]; codes [typeMismatch.house.area,typeMismatch.area,typeMismatch.java.lang.Double,typeMismatch]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [house.area,area]; arguments []; default message [area]]; default message [Failed to convert property value of type 'java.lang.String' to required type 'java.lang.Double' for property 'area'; nested exception is java.lang.NumberFormatException: For input string: "23平方米"]]
+2022-11-25 17:28:37.124  WARN 15916 --- [http-nio-9999-exec-10] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.validation.BindException: org.springframework.validation.BeanPropertyBindingResult: 1 errors
+Field error in object 'house' on field 'area': rejected value [ 23平方米]; codes [typeMismatch.house.area,typeMismatch.area,typeMismatch.java.lang.Double,typeMismatch]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [house.area,area]; arguments []; default message [area]]; default message [Failed to convert property value of type 'java.lang.String' to required type 'java.lang.Double' for property 'area'; nested exception is java.lang.NumberFormatException: For input string: "23平方米"]]
+2022-11-25 17:28:41.444  WARN 15916 --- [http-nio-9999-exec-1] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.validation.BindException: org.springframework.validation.BeanPropertyBindingResult: 1 errors
+Field error in object 'house' on field 'area': rejected value [ 23平方米]; codes [typeMismatch.house.area,typeMismatch.area,typeMismatch.java.lang.Double,typeMismatch]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [house.area,area]; arguments []; default message [area]]; default message [Failed to convert property value of type 'java.lang.String' to required type 'java.lang.Double' for property 'area'; nested exception is java.lang.NumberFormatException: For input string: "23平方米"]]
+2022-11-25 17:29:03.966  WARN 15916 --- [http-nio-9999-exec-2] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.validation.BindException: org.springframework.validation.BeanPropertyBindingResult: 1 errors
+Field error in object 'house' on field 'area': rejected value [ 23平方米]; codes [typeMismatch.house.area,typeMismatch.area,typeMismatch.java.lang.Double,typeMismatch]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [house.area,area]; arguments []; default message [area]]; default message [Failed to convert property value of type 'java.lang.String' to required type 'java.lang.Double' for property 'area'; nested exception is java.lang.NumberFormatException: For input string: "23平方米"]]
+2022-11-25 17:29:05.669  WARN 15916 --- [http-nio-9999-exec-3] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.validation.BindException: org.springframework.validation.BeanPropertyBindingResult: 1 errors
+Field error in object 'house' on field 'area': rejected value [ 23平方米]; codes [typeMismatch.house.area,typeMismatch.area,typeMismatch.java.lang.Double,typeMismatch]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [house.area,area]; arguments []; default message [area]]; default message [Failed to convert property value of type 'java.lang.String' to required type 'java.lang.Double' for property 'area'; nested exception is java.lang.NumberFormatException: For input string: "23平方米"]]
